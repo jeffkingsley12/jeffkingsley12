@@ -16,7 +16,6 @@ I build low-level C11 systems, Luganda language technology, scientific signal-pr
 | [**offline-pos**](https://github.com/jeffkingsley12/offline-pos) | Multi-tenant offline-first POS monorepo with SQLite database-per-tenant isolation, LRU connection pooling, and IndexedDB + CRDT/HLC sync. | Node.js, Express, SQLite, React |
 | [**mikrojaja**](https://github.com/jeffkingsley12/mikrojaja) | Automated Airtel Money SMS → MikroTik RouterOS WiFi voucher pipeline with an Android offline-queue gateway, HMAC-signed API, and Africa's Talking SMS delivery. | Node.js, SQLite, Java (Android), MikroTik |
 | [**MikroDash**](https://github.com/jeffkingsley12/MikroDash) | Operations dashboard for MikroTik RouterOS hotspots covering active sessions, vouchers, user profiles, IP bindings, and walled garden controls. | React, Vite, Zustand |
-| [**kitchen-converter**](https://github.com/jeffkingsley12/kitchen-converter) | Offline-first culinary operating system, density-aware unit converter, recipe parser/scaler, Schema.org JSON-LD importer, and multi-timer hub (`253` Jest tests). | React Native, Expo, TypeScript |
 | [**smero**](https://github.com/jeffkingsley12/smero) | Multi-tenant school management system with per-school data isolation built on `django-multitenant` and Citus for PostgreSQL. | Python, Django, DRF, PostgreSQL/Citus |
 
 ## Currently Building
